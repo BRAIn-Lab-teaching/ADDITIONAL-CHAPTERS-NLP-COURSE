@@ -27,8 +27,8 @@
 | 8 | 26.10.2026 | Evaluation: как измерять то, что трудно измерить | [Лекция](week08/lecture) | [Лекция](https://youtu.be/HCorCU-hfnQ) [Семинар](https://youtu.be/oB0B9XlKvVI) | |
 | 9 | 02.11.2026 | Retrieval-Augmented Generation (RAG) | [Лекция](week09/lecture) [Семинар](week09/seminar) | [Лекция](https://youtu.be/KL98ho9-3t4) [Семинар](https://youtu.be/zYK8jffsxQw) | [Лекция](https://rutube.ru/video/79edb19d3a0fb8a620dd16e902d57e24/) |
 | 10 | 09.11.2026 | Агенты | [Лекция](week10/lecture) [Семинар](week10/seminar) | [Лекция](https://youtu.be/9YINwYNYfrc) | |
-| 11 | 16.11.2026 | General efficiency: квантизация, дистилляция, pruning | | | |
-| 12 | 23.11.2026 | Inference efficiency: KV, speculative decoding, батчинг | | | |
+| 11 | 16.11.2026 | Inference efficiency I: квантизация, дистилляция, pruning | [Лекция](week11/lecture) | | |
+| 12 | 23.11.2026 | Inference efficiency II: KV, speculative decoding, батчинг | | | |
 | 13 | 30.11.2026 | Safety, interpretability, security | | | |
 | 14 | 07.12.2026 | Diffusion LLM | | | |
 | 15 | 14.12.2026 | VLM и мультимодальность | | | |
