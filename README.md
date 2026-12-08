@@ -30,8 +30,8 @@
 | 11 | 16.11.2026 | Inference efficiency I: квантизация, дистилляция, pruning | [Лекция](week11/lecture) | | |
 | 12 | 23.11.2026 | Inference efficiency II: KV, speculative decoding, батчинг | | | |
 | 13 | 30.11.2026 | Safety, interpretability, security | | | |
-| 14 | 07.12.2026 | Diffusion LLM | | | |
-| 15 | 14.12.2026 | VLM и мультимодальность | | | |
+| 14 | 07.12.2026 | VLM и мультимодальность | | | |
+| 15 | 14.12.2026 | Alternative LLM architectures: LoopLM, DiffusionLM, etc. | | | |
 
 ---
 
