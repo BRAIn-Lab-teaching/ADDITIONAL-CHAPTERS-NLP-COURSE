@@ -28,8 +28,8 @@
 | 9 | 02.11.2026 | Retrieval-Augmented Generation (RAG) | [Лекция](week09/lecture) [Семинар](week09/seminar) | [Лекция](https://youtu.be/KL98ho9-3t4) [Семинар](https://youtu.be/zYK8jffsxQw) | [Лекция](https://rutube.ru/video/79edb19d3a0fb8a620dd16e902d57e24/) |
 | 10 | 09.11.2026 | Агенты | [Лекция](week10/lecture) [Семинар](week10/seminar) | [Лекция](https://youtu.be/9YINwYNYfrc) | |
 | 11 | 16.11.2026 | Inference efficiency I: квантизация, дистилляция, pruning | [Лекция](week11/lecture) | | |
-| 12 | 23.11.2026 | Inference efficiency II: KV, speculative decoding, батчинг | | | |
-| 13 | 30.11.2026 | Safety, interpretability, security | | | |
+| 12 | 23.11.2026 | Inference efficiency II: KV, speculative decoding, батчинг | [Лекция](week12/lecture) | | |
+| 13 | 30.11.2026 | Safety, interpretability, security | [Лекция](week13/lecture) | | |
 | 14 | 07.12.2026 | VLM и мультимодальность | | | |
 | 15 | 14.12.2026 | Alternative LLM architectures: LoopLM, DiffusionLM, etc. | | | |
 
